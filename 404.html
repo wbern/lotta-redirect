@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lotta har flyttat</title>
+    <link rel="canonical" href="https://lotta.bernting.se/" />
+    <meta http-equiv="refresh" content="0; url=https://lotta.bernting.se/" />
+    <script>
+      (function () {
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations().then(function (regs) {
+            regs.forEach(function (r) {
+              r.unregister()
+            })
+          })
+        }
+        var target =
+          'https://lotta.bernting.se' +
+          location.pathname +
+          location.search +
+          location.hash
+        location.replace(target)
+      })()
+    </script>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        margin: 2rem auto;
+        max-width: 32rem;
+        padding: 0 1rem;
+        color: #333;
+        line-height: 1.5;
+      }
+      a {
+        color: #0066cc;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Lotta har flyttat</h1>
+    <p>
+      Appen finns nu p&aring;
+      <a href="https://lotta.bernting.se/">lotta.bernting.se</a>.
+    </p>
+    <p>Du skickas vidare automatiskt&hellip;</p>
+  </body>
+</html>
